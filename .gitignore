@@ -1,0 +1,15 @@
+# 下载结果与缓存
+bookstore/
+*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
